@@ -8,7 +8,7 @@ void jogar();
 int main()
 {
     char yn;
-
+    
     do {
         jogar();
 
@@ -30,6 +30,7 @@ int main()
 void jogar() {
     int dificuldade = 0;
     int escolhadif = 0;
+    int limite = 10;
 
     cout << "===== Qual dificuldade? =====" << endl;
     cout << " " << endl;
@@ -54,15 +55,20 @@ void jogar() {
     srand(time(0)); // "semente" — coloca uma vez, no início do main()
     int numeroSecreto = rand() % dificuldade + 1; // gera de 1 a 100
     int palpite = 0;
-    int tentativas = 1;
+    int tentativas = 0;
 
     cout << endl << "===== Vamos Jogar =====" << endl;
     cout << "escolha um numero de 1 a " << dificuldade << endl;
     cout << " " << endl;
+    cout << numeroSecreto;
 
     do {
         cout << "Digite seu palpite: " << endl;
         cin >> palpite;
+
+        if (escolhadif == 3) {
+            cout << endl << "Voce tem " << limite << " tentativas" << endl;
+        }
 
         if (palpite == numeroSecreto) {
             cout << endl << "Parabens Voce Acertou. Levou " << tentativas << " tentativas" << endl;
@@ -72,9 +78,20 @@ void jogar() {
         }
         else if (palpite < numeroSecreto) {
             cout << "Mais alto" << endl;
+            limite--;
         }
         else if (palpite > numeroSecreto) {
             cout << "Mais baixo" << endl;
+            limite--;
+        }
+
+        if (escolhadif == 3) {
+           
+            if (limite < 0) {
+                cout << "Perdeu" << endl;
+                break;
+            }
+
         }
 
         tentativas++;
