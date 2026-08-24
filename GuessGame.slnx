@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="GuessGame/GuessGame.vcxproj" Id="4cf161c7-faf2-4c37-be6d-02fb2017a694" />
+</Solution>

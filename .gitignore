@@ -1,0 +1,22 @@
+# Pastas da IDE
+.vs/
+.vscode/
+
+# Pastas de compilação
+x64/
+x86/
+Debug/
+Release/
+Build/
+
+# Arquivos de compilação/binários
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.idb
+*.vsidx
+
+# Arquivos de usuário (config pessoal do VS, não deve ser compartilhado)
+*.user
+*.suo
